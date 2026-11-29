@@ -1,0 +1,29 @@
+{
+  "slug": "us-history-2023",
+  "title": "US History Road Trip",
+  "summary": "Twelve days from New York to Jamestown and back: the 9/11 Memorial and Lady Liberty, Gettysburg, Colonial Williamsburg, Yorktown, Jamestowne, three days in Washington, Valley Forge, and Independence Hall, with a workbook for every kid.",
+  "status": "completed",
+  "type": "family",
+  "themes": ["history", "road trip", "museums", "church history", "Broadway"],
+  "when": "",
+  "start": "2023-06-05",
+  "end": "2023-06-16",
+  "group": "South family",
+  "stops": [
+    {"name": "New York City", "country": "United States", "lat": 40.758, "lng": -73.985},
+    {"name": "Hershey", "country": "United States", "lat": 40.288, "lng": -76.661},
+    {"name": "Gettysburg", "country": "United States", "lat": 39.819, "lng": -77.232},
+    {"name": "Williamsburg", "country": "United States", "lat": 37.271, "lng": -76.7},
+    {"name": "Richmond", "country": "United States", "lat": 37.673, "lng": -77.535},
+    {"name": "Washington, D.C.", "country": "United States", "lat": 38.889, "lng": -77.035},
+    {"name": "Valley Forge", "country": "United States", "lat": 40.097, "lng": -75.442},
+    {"name": "Philadelphia", "country": "United States", "lat": 39.949, "lng": -75.15}
+  ],
+  "route": "loop",
+  "cover": "images/lincoln.jpg",
+  "cover_caption": "The family in the Lincoln Memorial (family photo)",
+  "site": "https://andrewsouth.github.io/us-history-2023/",
+  "blog": "https://andrewandcourtenay.blogspot.com/2023/06/two-week-us-history-road-trip-summary.html",
+  "visibility": "public",
+  "notes": "Built in Nov 2026 from the family blog (andrewandcourtenay.blogspot.com), same format as england-wales-2024 and new-zealand-2018. Card for the travel atlas (andrewsouth/travel): run ./travel add ../us-history-2023 from the travel repo once the site is live."
+}

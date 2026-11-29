@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The South family's US History road trip, June 2023: New York City, Gettysburg, Williamsburg, Jamestown, Yorktown, Washington D.C., Valley Forge, and Philadelphia.">
+<meta property="og:title" content="US History Road Trip 2023 · The South family">
+<meta property="og:description" content="The South family's US History road trip, June 2023: New York City, Gettysburg, Williamsburg, Jamestown, Yorktown, Washington D.C., Valley Forge, and Philadelphia.">
+<meta property="og:image" content="https://andrewsouth.github.io/us-history-2023/images/lincoln.jpg">
+<meta property="og:url" content="https://andrewsouth.github.io/us-history-2023/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<title>US History Road Trip 2023 · The South family</title>
+<style>
+/* Tour page: a photo cover, the trip at a glance with the route map, the day-by-day table, the two islands, tips, and a closing banner. */
+:root{
+  --paper:#f5f6f3; --ink:#002E5D; --fg:#1F1F1F; --muted:#4A4A4A; --rule:#d9dcd6; --gold:#a5803c; --card:#ffffff;
+  --display:Georgia,"Times New Roman",serif; --body:Arial,Helvetica,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#11161d; --ink:#b9d2ee; --fg:#e6e8ea; --muted:#a6aeb8; --rule:#2a333e; --gold:#d6b06a; --card:#18202a; color-scheme:dark}}
+body{background:var(--paper);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55}
+a{color:inherit}
+.col{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:normal;text-wrap:balance;margin:0}
+.kicker{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+
+.cover{position:relative;color:#f4f3ee;background:#1b2430 url("images/lincoln.jpg") center 30%/cover no-repeat;min-height:min(80vh,640px);display:flex;align-items:flex-end}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,30,.05) 25%,rgba(14,20,30,.35) 55%,rgba(14,20,30,.85) 100%)}
+.cover .col{position:relative;width:100%;padding-block:120px 34px}
+.cover .kicker{color:#f1d9a6}
+.cover h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1;margin-top:10px;letter-spacing:-.01em;text-shadow:0 1px 18px rgba(0,0,0,.35)}
+.cover h1 span{display:block;font-style:italic;font-size:.5em;color:#efe0bd;margin-top:10px;letter-spacing:0}
+.tagline{margin:18px 0 0;font-size:.9rem;letter-spacing:.06em;color:#dfe3e7}
+.tagline b{font-weight:normal;margin:0 8px;color:#f1d9a6}
+.who{margin:8px 0 0;font-size:.85rem;color:#c9d0d8}
+.credit-on{position:absolute;right:max(12px,env(safe-area-inset-right,0px));bottom:8px;font-size:.62rem;color:rgba(255,255,255,.6)}
+
+section{padding-block:44px 6px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.sh h2{font-size:1.75rem;color:var(--ink)}
+.sh .kicker{color:var(--gold);white-space:nowrap}
+.sh::after{content:"";flex:1;border-top:1px solid var(--rule);transform:translateY(-6px)}
+.lede{font-size:1.06rem;max-width:66ch;margin:0 0 20px}
+
+.glancewrap{display:grid;grid-template-columns:250px 1fr;gap:18px;align-items:start}
+.glance{display:grid;grid-template-columns:1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.glance div{background:var(--card);padding:11px 14px;display:grid;gap:2px;min-width:0}
+.glance span{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.glance b{font-family:var(--display);font-weight:normal;font-size:1.08rem;color:var(--ink)}
+.glance small{font-size:.8rem;color:var(--muted)}
+.legend{display:grid;gap:6px;font-size:.84rem;margin-top:14px}
+.legend a{display:flex;align-items:center;gap:8px;color:var(--fg);text-decoration:none}
+.legend a:hover{text-decoration:underline}
+.legend i{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--rule);flex:none}
+.legend .ln{display:inline-block;width:22px;border-top:3px solid #9b3b2e;flex:none;vertical-align:middle;margin-right:4px}
+.legend .fl{border-top:3px dotted #18263a}
+.map{border-radius:4px;overflow:hidden;border:1px solid var(--rule);background:#e9e8e3}
+.map svg{display:block;width:100%;height:auto}
+@media (max-width:700px){.glancewrap{grid-template-columns:1fr}.glance{grid-template-columns:1fr 1fr}}
+
+.it{border-top:2px solid var(--ink)}
+.it .r{display:grid;grid-template-columns:44px minmax(0,1fr) 160px;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.it .hd{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:8px 0}
+.it .d{font-family:var(--display);font-style:italic;font-size:1.25rem;font-weight:bold}
+.it h3{font-size:1.04rem;color:var(--ink)}
+.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline}
+.it .ov{display:block;font-size:.78rem;color:var(--muted);margin-top:2px}
+.it p{margin:4px 0 0;font-size:.86rem;color:var(--muted)}
+.it .base{margin:0}
+.n{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--ink);color:#fff;font-family:var(--display);font-size:.66rem;margin:0 4px 0 8px;vertical-align:1px}
+.it p .n:first-child{margin-left:0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .n{background:#2c4a6e}}
+@media (max-width:600px){.it .hd{display:none}.it .r{grid-template-columns:38px minmax(0,1fr)}.it .base{grid-column:2}}
+
+.islands{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.isl{background:var(--card);border-radius:4px;overflow:hidden;text-decoration:none;color:inherit;border-top:5px solid var(--c)}
+.isl img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.isl .tx{padding:12px 15px 16px}
+.isl .when{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-weight:bold}
+.isl h3{font-size:1.4rem;color:var(--ink);margin:3px 0 6px}
+.isl p{margin:0;font-size:.9rem;color:var(--muted)}
+.isl:hover h3{text-decoration:underline}
+@media (max-width:620px){.islands{grid-template-columns:1fr}}
+
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.tips div{background:var(--card);padding:12px 15px;display:grid;gap:4px;align-content:start}
+.tips b{font-family:var(--display);font-weight:normal;color:var(--ink);font-size:1.06rem}
+.tips span{font-size:.86rem;color:var(--muted)}
+@media (max-width:760px){.tips{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.tips{grid-template-columns:1fr}}
+.tipnote{font-size:.8rem;color:var(--muted);margin:8px 0 0}
+
+.closing{position:relative;margin-top:48px;color:#f4f3ee;background:#1b2430 url("images/liberty.jpg") center 40%/cover no-repeat}
+.closing::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,20,30,.8),rgba(14,20,30,.25))}
+.closing .col{position:relative;padding-block:70px 64px}
+.closing h2{font-size:clamp(1.8rem,5vw,2.6rem);font-style:italic}
+.closing p{margin:10px 0 0;color:#dfe3e7;max-width:50ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cta a{color:#f4f3ee;text-decoration:none;border:1px solid rgba(244,243,238,.6);border-radius:99px;padding:8px 16px;font-size:.9rem}
+.cta a:hover{background:rgba(244,243,238,.15)}
+.credits{font-size:.68rem;color:var(--muted);padding-block:14px 30px;line-height:1.6}
+
+.sitenav{background:#18263a;color:#f2f1ec;font-family:Arial,Helvetica,sans-serif;font-size:.86rem;position:sticky;top:0;z-index:10}
+.sitenav .in{max-width:960px;margin:0 auto;display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;padding:9px max(16px,env(safe-area-inset-right,0px)) 9px max(16px,env(safe-area-inset-left,0px))}
+.sitenav .brand{font-family:Georgia,"Times New Roman",serif;font-size:1rem;color:#f2f1ec;text-decoration:none;margin-right:auto}
+.sitenav a.pg{color:#b9c0c8;text-decoration:none;padding:3px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.sitenav a.pg:hover{color:#f2f1ec}
+.sitenav a.pg[aria-current]{color:#f2f1ec;border-bottom-color:#d6b06a}
+@media (max-width:640px){.sitenav .in{gap:2px 12px}.sitenav .brand{flex-basis:100%}}
+body{margin:0}
+@media print{.sitenav{display:none}}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="Site"><div class="in"><a class="brand" href="index.html">US History Trip 2023</a><a class="pg" href="index.html" aria-current=page>Tour</a><a class="pg" href="nyc.html">New York</a><a class="pg" href="south.html">Gettysburg and Virginia</a><a class="pg" href="dc.html">Washington</a><a class="pg" href="philly.html">Philadelphia</a><a class="pg" href="journal.html">Journal</a></div></nav>
+
+<header class="cover"><div class="col">
+  <p class="kicker">The South family · A US History road trip · June 2023</p>
+  <h1>New York to Jamestown and back<span>Twelve days with the people who came before us</span></h1>
+  <p class="tagline">New York<b>·</b>Gettysburg<b>·</b>Williamsburg<b>·</b>Jamestowne<b>·</b>Yorktown<b>·</b>Washington<b>·</b>Valley Forge<b>·</b>Philadelphia</p>
+  <p class="who">Andrew, Courtenay, Eric, Macey, Christian, Kate, Claire, Lily, and Rachel (Hailey was serving her mission in Virginia)</p>
+</div><span class="credit-on">The family in the Lincoln Memorial</span></header>
+
+<section id="route"><div class="col">
+  <div class="sh"><span class="kicker">The route</span><h2>At a glance</h2></div>
+  <p class="lede">Two weeks before we left, each kid researched one of the sites and gave the family a presentation, and Courtenay made everyone a workbook with a page and a quiz for each stop. Then we flew to New York, saw the city on foot and by subway, and rented a van for a loop south: Gettysburg, the Historic Triangle of Williamsburg, Jamestowne, and Yorktown, three days in Washington, Valley Forge, and Philadelphia, then back to New York to fly home. We came back with a deeper appreciation for those who fought for the freedoms we enjoy.</p>
+  <div class="glancewrap">
+    <div>
+      <div class="glance">
+        <div><span>When</span><b>June 5 to 16, 2023</b><small>12 days, before Virginia schools let out</small></div>
+        <div><span>Travelers</span><b>Nine</b><small>Parents and seven of the eight kids</small></div>
+        <div><span>Fly in, fly home</span><b>New York City</b><small>Via Denver on the way out</small></div>
+        <div><span>Getting around</span><b>Subway, then a van</b><small>A rented Ford Transit from Day 4</small></div>
+        <div><span>Driving</span><b>About 920 miles</b><small>A loop over nine days</small></div>
+      </div>
+      <div class="legend">
+        <a href="nyc.html"><i style="background:#2f6f9f"></i>New York City · Days 1 to 3 and 12</a>
+        <a href="south.html"><i style="background:#2e6e4a"></i>Gettysburg and Virginia · Days 4 to 7</a>
+        <a href="dc.html"><i style="background:#7a2e6b"></i>Washington, D.C. · Days 7 to 9</a>
+        <a href="philly.html"><i style="background:#b35c1e"></i>Valley Forge and Philadelphia · Days 10 and 11</a>
+        <span><span class="ln"></span>Driving</span>
+      </div>
+    </div>
+    <div class="map" role="img" aria-label="Relief map of the Mid-Atlantic showing the driving loop from New York City to Hershey, Gettysburg, Williamsburg, Richmond, Washington D.C., Valley Forge, Philadelphia, and back to New York">
+    <svg viewBox="0 0 1100 1147" xmlns="http://www.w3.org/2000/svg" font-family="Arial,Helvetica,sans-serif">
+<image href="map/overview-basemap.jpg" x="0" y="0" width="1100" height="1147"/>
+<path d="M948.5,73.7 L944.6,80.2 L934.7,78.2 L931.7,75.8 L918.5,77.2 L910.7,84.2 L904.1,84.7 L898.6,82.4 L892.8,85.7 L884.6,83.1 L874.2,83.9 L864.7,88.2 L853.4,97.8 L846.3,101.2 L835.4,102.6 L795.5,103.8 L773.7,101.1 L767.8,102.7 L757.6,102.9 L743.4,107.1 L731.7,105.9 L723.2,102.1 L718.6,101.4 L715.9,98.4 L711.4,99.0 L701.3,95.3 L696.1,96.1 L693.3,100.3 L690.4,101.6 L688.5,100.2 L686.4,94.5 L683.4,94.0 L675.1,96.8 L673.4,100.3 L665.6,105.4 L659.6,114.6 L654.4,117.4 L649.3,117.3 L642.0,120.0 L639.7,124.0 L631.2,129.4 L625.1,127.3 L609.0,125.1 L596.4,119.4 L582.7,123.4 L566.6,121.6 L557.5,123.2 L541.0,122.2 L533.7,123.8 L528.1,122.5 L514.7,124.7 L482.4,140.4 L417.8,159.2 L412.1,158.8 L404.5,160.2 L395.1,165.6 L381.6,170.0 L378.3,169.5 L377.9,172.4 L362.9,182.3 L366.0,189.0 L365.2,193.3 L367.6,196.7 L367.6,198.9 L365.7,202.6 L358.8,206.0 L360.1,207.0 L358.6,206.1 L354.7,209.7 L353.5,214.0 L350.6,215.1 L339.4,213.9 L329.1,216.5 L318.0,215.3 L308.1,221.4 L300.5,222.3 L300.3,225.0 L292.5,231.5 L284.6,244.1 L282.9,249.9 L277.8,255.6 L274.8,266.4 L268.9,278.8 L258.2,295.6 L255.8,305.4 L251.1,310.3 L245.5,321.9 L242.5,328.6 L242.5,333.6 L235.2,338.5 L235.5,353.2 L228.8,356.8 L225.3,362.4 L220.4,365.2 L215.0,377.7 L209.9,379.9 L194.6,394.7 L190.2,408.5 L192.9,423.7 L198.1,432.1 L198.7,437.6 L197.0,449.1 L190.9,454.9 L190.0,458.4 L196.3,466.8 L201.6,477.9 L207.9,483.1 L223.1,508.4 L225.8,515.7 L246.1,545.0 L248.3,551.4 L251.3,555.5 L254.8,567.2 L251.3,574.5 L251.3,578.4 L247.1,580.4 L246.2,584.2 L243.9,585.8 L239.0,593.8 L238.1,597.9 L237.1,625.7 L239.9,630.6 L246.9,633.8 L244.8,646.5 L237.3,656.1 L234.9,664.9 L225.2,669.6 L220.2,682.7 L211.8,696.9 L209.7,703.5 L203.8,710.0 L201.8,716.4 L196.3,725.0 L195.8,730.9 L190.3,744.0 L183.9,751.0 L175.4,764.9 L175.4,770.1 L172.7,781.6 L176.2,789.2 L176.5,797.0 L174.6,815.4 L172.0,823.2 L172.2,831.0 L175.9,841.9 L177.9,864.0 L185.0,878.7 L186.8,900.8 L184.7,908.6 L184.3,918.9 L187.4,934.3 L186.5,943.3 L188.0,951.0 L193.7,952.8 L197.4,956.6 L204.2,958.9 L207.8,966.7 L212.7,971.8 L217.3,974.1 L222.4,979.9 L226.6,989.6 L232.9,990.9 L241.3,989.8 L263.4,992.8 L300.0,999.6 L307.1,1002.6 L322.3,1015.4 L333.6,1021.5 L352.4,1043.7 L355.5,1049.2 L350.7,1056.4 L350.7,1058.5 L351.9,1058.3" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M948.5,73.7 L944.6,80.2 L934.7,78.2 L931.7,75.8 L918.5,77.2 L910.7,84.2 L904.1,84.7 L898.6,82.4 L892.8,85.7 L884.6,83.1 L874.2,83.9 L864.7,88.2 L853.4,97.8 L846.3,101.2 L835.4,102.6 L795.5,103.8 L773.7,101.1 L767.8,102.7 L757.6,102.9 L743.4,107.1 L731.7,105.9 L723.2,102.1 L718.6,101.4 L715.9,98.4 L711.4,99.0 L701.3,95.3 L696.1,96.1 L693.3,100.3 L690.4,101.6 L688.5,100.2 L686.4,94.5 L683.4,94.0 L675.1,96.8 L673.4,100.3 L665.6,105.4 L659.6,114.6 L654.4,117.4 L649.3,117.3 L642.0,120.0 L639.7,124.0 L631.2,129.4 L625.1,127.3 L609.0,125.1 L596.4,119.4 L582.7,123.4 L566.6,121.6 L557.5,123.2 L541.0,122.2 L533.7,123.8 L528.1,122.5 L514.7,124.7 L482.4,140.4 L417.8,159.2 L412.1,158.8 L404.5,160.2 L395.1,165.6 L381.6,170.0 L378.3,169.5 L377.9,172.4 L362.9,182.3 L366.0,189.0 L365.2,193.3 L367.6,196.7 L367.6,198.9 L365.7,202.6 L358.8,206.0 L360.1,207.0 L358.6,206.1 L354.7,209.7 L353.5,214.0 L350.6,215.1 L339.4,213.9 L329.1,216.5 L318.0,215.3 L308.1,221.4 L300.5,222.3 L300.3,225.0 L292.5,231.5 L284.6,244.1 L282.9,249.9 L277.8,255.6 L274.8,266.4 L268.9,278.8 L258.2,295.6 L255.8,305.4 L251.1,310.3 L245.5,321.9 L242.5,328.6 L242.5,333.6 L235.2,338.5 L235.5,353.2 L228.8,356.8 L225.3,362.4 L220.4,365.2 L215.0,377.7 L209.9,379.9 L194.6,394.7 L190.2,408.5 L192.9,423.7 L198.1,432.1 L198.7,437.6 L197.0,449.1 L190.9,454.9 L190.0,458.4 L196.3,466.8 L201.6,477.9 L207.9,483.1 L223.1,508.4 L225.8,515.7 L246.1,545.0 L248.3,551.4 L251.3,555.5 L254.8,567.2 L251.3,574.5 L251.3,578.4 L247.1,580.4 L246.2,584.2 L243.9,585.8 L239.0,593.8 L238.1,597.9 L237.1,625.7 L239.9,630.6 L246.9,633.8 L244.8,646.5 L237.3,656.1 L234.9,664.9 L225.2,669.6 L220.2,682.7 L211.8,696.9 L209.7,703.5 L203.8,710.0 L201.8,716.4 L196.3,725.0 L195.8,730.9 L190.3,744.0 L183.9,751.0 L175.4,764.9 L175.4,770.1 L172.7,781.6 L176.2,789.2 L176.5,797.0 L174.6,815.4 L172.0,823.2 L172.2,831.0 L175.9,841.9 L177.9,864.0 L185.0,878.7 L186.8,900.8 L184.7,908.6 L184.3,918.9 L187.4,934.3 L186.5,943.3 L188.0,951.0 L193.7,952.8 L197.4,956.6 L204.2,958.9 L207.8,966.7 L212.7,971.8 L217.3,974.1 L222.4,979.9 L226.6,989.6 L232.9,990.9 L241.3,989.8 L263.4,992.8 L300.0,999.6 L307.1,1002.6 L322.3,1015.4 L333.6,1021.5 L352.4,1043.7 L355.5,1049.2 L350.7,1056.4 L350.7,1058.5 L351.9,1058.3" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.9,1058.3 L354.5,1058.2 L360.2,1063.8 L364.3,1062.7 L371.7,1072.0 L379.8,1075.8 L383.6,1069.1 L388.2,1068.3 L393.2,1071.2 L395.4,1069.3 L393.2,1071.2 L388.2,1068.3 L383.6,1069.1 L379.7,1075.7 L372.4,1072.3 L367.3,1067.4 L363.6,1066.6 L360.4,1063.1 L355.0,1064.7 L346.3,1063.9 L345.1,1062.7 L341.2,1067.6 L337.9,1066.8 L334.6,1069.1 L333.4,1072.9 L334.7,1074.5 L333.4,1072.7 L334.8,1068.9 L338.0,1066.8 L341.2,1067.6 L347.0,1060.2 L351.9,1058.3" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M351.9,1058.3 L354.5,1058.2 L360.2,1063.8 L364.3,1062.7 L371.7,1072.0 L379.8,1075.8 L383.6,1069.1 L388.2,1068.3 L393.2,1071.2 L395.4,1069.3 L393.2,1071.2 L388.2,1068.3 L383.6,1069.1 L379.7,1075.7 L372.4,1072.3 L367.3,1067.4 L363.6,1066.6 L360.4,1063.1 L355.0,1064.7 L346.3,1063.9 L345.1,1062.7 L341.2,1067.6 L337.9,1066.8 L334.6,1069.1 L333.4,1072.9 L334.7,1074.5 L333.4,1072.7 L334.8,1068.9 L338.0,1066.8 L341.2,1067.6 L347.0,1060.2 L351.9,1058.3" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.9,1058.3 L350.7,1058.5 L350.7,1056.4 L356.0,1049.0 L352.5,1043.7 L333.2,1020.9 L322.7,1015.6 L313.6,1006.9 L305.0,1000.9 L262.8,992.5 L241.2,989.7 L232.5,990.8 L227.7,989.1 L220.4,977.1 L216.8,973.5 L212.6,971.6 L207.6,966.2 L204.0,958.6 L197.0,956.2 L193.4,952.5 L181.9,950.0 L175.2,945.5 L166.6,944.3 L168.2,946.9 L167.3,945.3 L168.1,944.5 L171.9,944.5 L181.8,950.1 L187.0,951.7 L187.8,948.5 L186.6,943.5 L187.4,934.1 L184.3,919.0 L184.9,907.9 L186.9,900.9 L185.1,878.6 L177.8,863.4 L176.0,841.8 L172.2,830.3 L172.2,822.8 L174.7,815.3 L176.6,796.9 L176.4,789.4 L172.9,781.6 L175.5,770.3 L175.3,765.5 L184.0,751.2 L190.3,744.3 L196.1,731.2 L196.6,724.8 L201.9,716.5 L204.0,710.4 L209.8,703.5 L211.9,697.0 L220.3,682.8 L225.4,669.6 L235.0,665.2 L237.4,656.0 L244.8,646.7 L247.7,633.2 L252.0,628.7 L267.2,619.7 L272.8,611.5 L270.4,609.6" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M351.9,1058.3 L350.7,1058.5 L350.7,1056.4 L356.0,1049.0 L352.5,1043.7 L333.2,1020.9 L322.7,1015.6 L313.6,1006.9 L305.0,1000.9 L262.8,992.5 L241.2,989.7 L232.5,990.8 L227.7,989.1 L220.4,977.1 L216.8,973.5 L212.6,971.6 L207.6,966.2 L204.0,958.6 L197.0,956.2 L193.4,952.5 L181.9,950.0 L175.2,945.5 L166.6,944.3 L168.2,946.9 L167.3,945.3 L168.1,944.5 L171.9,944.5 L181.8,950.1 L187.0,951.7 L187.8,948.5 L186.6,943.5 L187.4,934.1 L184.3,919.0 L184.9,907.9 L186.9,900.9 L185.1,878.6 L177.8,863.4 L176.0,841.8 L172.2,830.3 L172.2,822.8 L174.7,815.3 L176.6,796.9 L176.4,789.4 L172.9,781.6 L175.5,770.3 L175.3,765.5 L184.0,751.2 L190.3,744.3 L196.1,731.2 L196.6,724.8 L201.9,716.5 L204.0,710.4 L209.8,703.5 L211.9,697.0 L220.3,682.8 L225.4,669.6 L235.0,665.2 L237.4,656.0 L244.8,646.7 L247.7,633.2 L252.0,628.7 L267.2,619.7 L272.8,611.5 L270.4,609.6" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M278.4,606.2 L295.0,605.8 L299.1,601.3 L302.2,594.4 L305.8,590.4 L310.4,577.8 L315.8,573.6 L323.3,554.5 L337.3,539.7 L341.0,531.5 L350.2,519.3 L361.9,511.8 L363.2,508.8 L368.1,509.7 L371.1,506.5 L378.5,505.8 L384.2,496.9 L384.4,491.2 L393.4,477.0 L405.5,468.9 L416.5,455.6 L424.2,449.5 L433.1,447.7 L452.3,436.1 L467.0,422.9 L476.5,411.3 L485.1,408.0 L489.2,407.7 L492.2,405.2 L504.2,400.9 L508.8,397.0 L513.9,395.8 L522.3,390.9 L526.6,392.1 L540.7,390.6 L553.5,392.7 L571.1,388.3 L580.9,380.3 L596.3,374.4 L601.3,366.7 L604.7,357.9 L607.1,355.9 L605.1,343.0 L607.7,334.3 L606.1,324.2 L596.2,306.7 L598.5,300.7 L596.3,293.9 L598.3,286.7 L596.4,281.5 L602.0,274.8 L611.8,274.5 L632.1,268.3 L631.4,264.4 L628.7,262.4 L633.1,259.4 L634.9,263.5 L649.0,268.0 L653.7,270.9 L664.1,269.0 L669.3,276.4 L682.9,288.0 L680.2,294.2 L685.4,299.7 L686.6,299.4" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M278.4,606.2 L295.0,605.8 L299.1,601.3 L302.2,594.4 L305.8,590.4 L310.4,577.8 L315.8,573.6 L323.3,554.5 L337.3,539.7 L341.0,531.5 L350.2,519.3 L361.9,511.8 L363.2,508.8 L368.1,509.7 L371.1,506.5 L378.5,505.8 L384.2,496.9 L384.4,491.2 L393.4,477.0 L405.5,468.9 L416.5,455.6 L424.2,449.5 L433.1,447.7 L452.3,436.1 L467.0,422.9 L476.5,411.3 L485.1,408.0 L489.2,407.7 L492.2,405.2 L504.2,400.9 L508.8,397.0 L513.9,395.8 L522.3,390.9 L526.6,392.1 L540.7,390.6 L553.5,392.7 L571.1,388.3 L580.9,380.3 L596.3,374.4 L601.3,366.7 L604.7,357.9 L607.1,355.9 L605.1,343.0 L607.7,334.3 L606.1,324.2 L596.2,306.7 L598.5,300.7 L596.3,293.9 L598.3,286.7 L596.4,281.5 L602.0,274.8 L611.8,274.5 L632.1,268.3 L631.4,264.4 L628.7,262.4 L633.1,259.4 L634.9,263.5 L649.0,268.0 L653.7,270.9 L664.1,269.0 L669.3,276.4 L682.9,288.0 L680.2,294.2 L685.4,299.7 L686.6,299.4" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M692.9,303.8 L695.1,302.4 L696.1,299.1 L706.5,292.7 L710.1,287.1 L720.6,281.4 L726.1,275.6 L749.1,258.6 L751.2,252.6 L767.6,257.3 L775.2,261.7 L785.4,261.2 L803.7,241.4 L830.7,219.2 L832.7,216.1 L847.5,170.3 L857.7,150.1 L866.4,140.2 L875.7,134.1 L883.6,131.9 L887.6,128.7 L894.8,117.1 L900.1,105.8 L899.4,103.9 L913.9,114.0 L924.9,113.2 L932.8,115.7 L939.6,112.3 L938.8,114.3 L946.4,117.7 L950.6,123.6 L948.8,113.9 L951.4,110.2 L950.5,103.8 L951.5,102.1 L947.0,96.7 L942.6,86.4 L943.8,76.8 L945.5,75.7 L950.0,66.0" fill="none" stroke="#fff" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<path d="M692.9,303.8 L695.1,302.4 L696.1,299.1 L706.5,292.7 L710.1,287.1 L720.6,281.4 L726.1,275.6 L749.1,258.6 L751.2,252.6 L767.6,257.3 L775.2,261.7 L785.4,261.2 L803.7,241.4 L830.7,219.2 L832.7,216.1 L847.5,170.3 L857.7,150.1 L866.4,140.2 L875.7,134.1 L883.6,131.9 L887.6,128.7 L894.8,117.1 L900.1,105.8 L899.4,103.9 L913.9,114.0 L924.9,113.2 L932.8,115.7 L939.6,112.3 L938.8,114.3 L946.4,117.7 L950.6,123.6 L948.8,113.9 L951.4,110.2 L950.5,103.8 L951.5,102.1 L947.0,96.7 L942.6,86.4 L943.8,76.8 L945.5,75.7 L950.0,66.0" fill="none" stroke="#9b3b2e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="948.5" cy="73.7" r="11" fill="#2f6f9f" stroke="#fff" stroke-width="3"/>
+<text x="930.5" y="49.7" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">New York City</text>
+<text x="930.5" y="72.7" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 1–3 and 12</text>
+<circle cx="360.6" cy="206.4" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="378.6" y="198.4" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Hershey</text>
+<text x="378.6" y="221.4" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 4</text>
+<circle cx="235.0" cy="341.2" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="217.0" y="333.2" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Gettysburg</text>
+<text x="217.0" y="356.2" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 4</text>
+<circle cx="628.8" cy="261.6" r="11" fill="#b35c1e" stroke="#fff" stroke-width="3"/>
+<text x="612.8" y="239.6" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Valley Forge</text>
+<text x="612.8" y="262.6" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 10</text>
+<circle cx="692.9" cy="303.6" r="11" fill="#b35c1e" stroke="#fff" stroke-width="3"/>
+<text x="710.9" y="329.6" text-anchor="start" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Philadelphia</text>
+<text x="710.9" y="352.6" text-anchor="start" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 10–11</text>
+<circle cx="275.0" cy="605.8" r="11" fill="#7a2e6b" stroke="#fff" stroke-width="3"/>
+<text x="257.0" y="613.8" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Washington, D.C.</text>
+<text x="257.0" y="636.8" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 7–9</text>
+<circle cx="168.3" cy="946.7" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="150.3" y="954.7" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Richmond</text>
+<text x="150.3" y="977.7" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Day 7</text>
+<circle cx="351.9" cy="1058.2" r="11" fill="#2e6e4a" stroke="#fff" stroke-width="3"/>
+<text x="333.9" y="1084.2" text-anchor="end" font-family="Georgia,serif" font-size="27" fill="#18263a" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Williamsburg</text>
+<text x="333.9" y="1107.2" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8a6a2e" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Days 4–7</text>
+<text x="462.0" y="925.2" text-anchor="middle" font-size="22" font-style="italic" letter-spacing="3" fill="#4d6a86" opacity=".85">Chesapeake Bay</text>
+<text x="858.0" y="855.6" text-anchor="middle" font-size="22" font-style="italic" letter-spacing="3" fill="#4d6a86" opacity=".85">Atlantic Ocean</text>
+<text x="198.0" y="72.7" text-anchor="middle" font-size="17" letter-spacing="4" fill="#3b4452" opacity=".6">PENNSYLVANIA</text>
+<text x="66.0" y="757.6" text-anchor="middle" font-size="17" letter-spacing="4" fill="#3b4452" opacity=".6">VIRGINIA</text>
+<text x="88.0" y="517.8" text-anchor="middle" font-size="17" letter-spacing="4" fill="#3b4452" opacity=".6">MARYLAND</text>
+<text x="781.0" y="418.1" text-anchor="middle" font-size="17" letter-spacing="4" fill="#3b4452" opacity=".6">NEW JERSEY</text>
+<g transform="translate(1044 70)" fill="#18263a"><path d="M0,-28 L11,10 L0,3 L-11,10 Z"/><text y="36" text-anchor="middle" font-size="20" font-family="Georgia,serif">N</text></g>
+<g font-size="17" fill="#2b2f35"><rect x="817" y="1063" width="233" height="50" rx="5" fill="#f7f6f2" fill-opacity=".85"/><line x1="831.5" y1="1097" x2="1036.0" y2="1097" stroke="#2b2f35" stroke-width="3"/><line x1="831.5" y1="1090" x2="831.5" y2="1104" stroke="#2b2f35" stroke-width="3"/><line x1="1036.0" y1="1090" x2="1036.0" y2="1104" stroke="#2b2f35" stroke-width="3"/><text x="831.5" y="1085">0</text><text x="1036.0" y="1085" text-anchor="end">50 mi</text></g>
+<text x="1088" text-anchor="end" y="1135" font-size="14" fill="#4a4f57" paint-order="stroke" stroke="#f7f6f2" stroke-width="7" stroke-linejoin="round">Relief: Esri, USGS · Roads: © OpenStreetMap contributors</text>
+</svg>
+    </div>
+  </div>
+</div></section>
+
+<section class="days"><div class="col">
+  <div class="sh"><span class="kicker">Itinerary</span><h2>Day by day</h2></div>
+  <div class="it">
+  <div class="r hd"><span>Day</span><span>What we did</span><span>Overnight</span></div>
+<div class="r"><span class="d" style="color:#2f6f9f">1</span><div><h3><a href="nyc.html#day-1">Fly to New York</a></h3><span class="ov">Mon Jun 5</span></div><p class="base">Midtown Manhattan</p></div>
+<div class="r"><span class="d" style="color:#2f6f9f">2</span><div><h3><a href="nyc.html#day-2">Central Park, Midtown, and Broadway</a></h3><span class="ov">Tue Jun 6</span><p><span class="n">1</span>Natural History <span class="n">2</span>Central Park <span class="n">3</span>Rockefeller Center <span class="n">4</span>Times Square <span class="n">5</span>Library and Grand Central <span class="n">6</span>Madison Square Garden <span class="n">7</span>Brooklyn Bridge</p></div><p class="base">Midtown Manhattan</p></div>
+<div class="r"><span class="d" style="color:#2f6f9f">3</span><div><h3><a href="nyc.html#day-3">The 9/11 Memorial, Lady Liberty, and Ellis Island</a></h3><span class="ov">Wed Jun 7</span><p><span class="n">8</span>9/11 Memorial <span class="n">9</span>Supreme Court <span class="n">10</span>Wall Street <span class="n">11</span>Statue of Liberty <span class="n">12</span>Ellis Island <span class="n">13</span>Chelsea Market <span class="n">5</span>Library and Grand Central <span class="n">4</span>Times Square</p></div><p class="base">Midtown Manhattan</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">4</span><div><h3><a href="south.html#day-4">Hershey and Gettysburg</a></h3><span class="ov">Thu Jun 8</span><p><span class="n">1</span>Hershey <span class="n">2</span>Gettysburg</p></div><p class="base">Williamsburg</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">5</span><div><h3><a href="south.html#day-5">Busch Gardens</a></h3><span class="ov">Fri Jun 9</span><p><span class="n">3</span>Busch Gardens</p></div><p class="base">Williamsburg</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">6</span><div><h3><a href="south.html#day-6">Williamsburg, Yorktown, and Jamestowne</a></h3><span class="ov">Sat Jun 10</span><p><span class="n">4</span>Colonial Williamsburg <span class="n">5</span>Yorktown <span class="n">6</span>Jamestowne</p></div><p class="base">Williamsburg</p></div>
+<div class="r"><span class="d" style="color:#2e6e4a">7</span><div><h3><a href="south.html#day-7">Sunday: church, Richmond, and Arlington</a></h3><span class="ov">Sun Jun 11</span><p><span class="n">7</span>Church <span class="n">8</span>Richmond Temple <span class="n">1</span>Arlington</p></div><p class="base">Washington, D.C.</p></div>
+<div class="r"><span class="d" style="color:#7a2e6b">8</span><div><h3><a href="dc.html#day-8">Museums and memorials on the Mall</a></h3><span class="ov">Mon Jun 12</span><p><span class="n">2</span>Natural History <span class="n">3</span>American History <span class="n">4</span>WWII Memorial <span class="n">5</span>Vietnam <span class="n">6</span>Lincoln Memorial <span class="n">7</span>Korean War <span class="n">8</span>Washington Monument <span class="n">9</span>Air and Space</p></div><p class="base">Washington, D.C.</p></div>
+<div class="r"><span class="d" style="color:#7a2e6b">9</span><div><h3><a href="dc.html#day-9">Udvar-Hazy, Ford's Theatre, and the Archives</a></h3><span class="ov">Tue Jun 13</span><p><span class="n">10</span>Udvar-Hazy Center <span class="n">11</span>Ford's Theatre <span class="n">12</span>White House <span class="n">13</span>Archives <span class="n">14</span>Jefferson <span class="n">15</span>FDR <span class="n">16</span>MLK <span class="n">17</span>Capitol <span class="n">18</span>D.C. Temple</p></div><p class="base">Washington, D.C.</p></div>
+<div class="r"><span class="d" style="color:#b35c1e">10</span><div><h3><a href="philly.html#day-10">Valley Forge and Rocky</a></h3><span class="ov">Wed Jun 14</span><p><span class="n">1</span>Valley Forge <span class="n">2</span>Rocky <span class="n">3</span>Philadelphia Temple</p></div><p class="base">Philadelphia</p></div>
+<div class="r"><span class="d" style="color:#b35c1e">11</span><div><h3><a href="philly.html#day-11">Philadelphia: the Liberty Bell and Independence Hall</a></h3><span class="ov">Thu Jun 15</span><p><span class="n">3</span>Philadelphia Temple <span class="n">4</span>Reading Terminal <span class="n">5</span>Liberty Bell <span class="n">6</span>Franklin's grave <span class="n">7</span>Independence Hall <span class="n">8</span>Washington Square <span class="n">9</span>Geno's and Pat's</p></div><p class="base">Philadelphia</p></div>
+<div class="r"><span class="d" style="color:#2f6f9f">12</span><div><h3><a href="nyc.html#day-12">Coney Island, Katz's, and home</a></h3><span class="ov">Fri Jun 16</span><p><span class="n">14</span>Coney Island <span class="n">15</span>Manhattan Temple <span class="n">16</span>Katz's</p></div><p class="base">Home, 2:30 am</p></div>
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">Four parts</span><h2>Where we went</h2></div>
+  <div class="islands">
+    <a class="isl" href="nyc.html" style="--c:#2f6f9f"><img src="images/ferry.jpg" alt="The family on the Statue of Liberty ferry"><div class="tx"><span class="when">Days 1 to 3 and 12</span><h3>New York City</h3><p>Central Park and Broadway, the 9/11 Memorial, the Statue of Liberty and Ellis Island in the wildfire smoke, and Coney Island and Katz's on the way out.</p></div></a>
+    <a class="isl" href="south.html" style="--c:#2e6e4a"><img src="images/palace.jpg" alt="The family at the Governor's Palace in Colonial Williamsburg"><div class="tx"><span class="when">Days 4 to 7</span><h3>Gettysburg and Virginia</h3><p>Hershey and the Gettysburg battlefield, a day at Busch Gardens, Colonial Williamsburg, Yorktown, Jamestowne, and the Richmond temple.</p></div></a>
+    <a class="isl" href="dc.html" style="--c:#7a2e6b"><img src="images/jefferson.jpg" alt="The family at the Jefferson Memorial"><div class="tx"><span class="when">Days 7 to 9</span><h3>Washington, D.C.</h3><p>Arlington, the Smithsonian, every memorial on the Mall, Ford's Theatre, the founding documents, and the D.C. temple.</p></div></a>
+    <a class="isl" href="philly.html" style="--c:#b35c1e"><img src="images/indhall.jpg" alt="The family at Independence Hall"><div class="tx"><span class="when">Days 10 and 11</span><h3>Valley Forge and Philadelphia</h3><p>Washington's winter camp, the Rocky steps, the Liberty Bell, Independence Hall, and a cheesesteak taste test.</p></div></a>
+  </div>
+</div></section>
+
+<section><div class="col">
+  <div class="sh"><span class="kicker">If you go</span><h2>What we'd tell a friend</h2></div>
+  <div class="tips"><div><b>Give the kids the sites first</b><span>Two weeks before, each kid researched one of the history sites and gave a presentation to the family. It set up the whole trip.</span></div><div><b>Make a workbook</b><span>Courtenay made each kid a workbook with a page and a quiz for every site. We read before each visit and went over the answers after. Favorite question: "Why are you grateful we visited this site?" Completed books earned a prize.</span></div><div><b>Stay in the middle of Manhattan</b><span>We thought about staying outside the city to save money, but the Midtown hotel with the Empire State Building in the window was worth it.</span></div><div><b>Walk the city, then rent the van</b><span>New York on foot and by subway, then a rented Ford Transit van for the loop to Gettysburg, Virginia, Washington, and Philadelphia, and back to New York to fly home.</span></div><div><b>Buy the audio tours</b><span>Self-guided driving tours made Gettysburg, Yorktown, and Valley Forge come alive, and a walking tour on a Bluetooth speaker covered Colonial Williamsburg.</span></div><div><b>Go before schools let out</b><span>Early June, before Virginia schools were out, meant no lines at Busch Gardens and light crowds everywhere.</span></div><div><b>Book Ford's Theatre ahead</b><span>Entry is by timed ticket. A White House tour takes much more planning and a security check; the visitor center doesn't.</span></div><div><b>Carry-ons only</b><span>Nine people, two weeks, subways, and a van: carry-ons were the way to go.</span></div><div><b>Leave more time</b><span>You could spend a week in Williamsburg and another in D.C. If we'd had more days, we'd have added Boston.</span></div></div>
+  <p class="tipnote">From Courtenay's summary post on the family blog, which has the details.</p>
+</div></section>
+
+<footer class="closing"><div class="col">
+  <h2>"Why are you grateful we visited this site?"</h2>
+  <p>Twelve days, about 920 miles, a fridge magnet from almost every stop, and a family that came home grateful.</p>
+  <p class="cta"><a href="journal.html">Every blog post</a><a href="https://www.youtube.com/watch?v=1wvU3CwHTmc">Christian's trip video</a></p>
+</div></footer>
+<div class="col credits">Photos and stories from the family blog, <a href="https://andrewandcourtenay.blogspot.com/">andrewandcourtenay.blogspot.com</a>. Maps: relief and city basemaps by Esri (with USGS, HERE, and Garmin); roads © OpenStreetMap contributors, routed with OSRM.</div>
+</body>
+</html>

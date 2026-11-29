@@ -1,0 +1,61 @@
+{
+ "nyc": {
+  "amnh": 1,
+  "central-park": 2,
+  "rockefeller": 3,
+  "times-square": 4,
+  "nypl": 5,
+  "msg": 6,
+  "brooklyn-bridge": 7,
+  "memorial-911": 8,
+  "court": 9,
+  "wall-street": 10,
+  "liberty": 11,
+  "ellis": 12,
+  "chelsea": 13,
+  "coney": 14,
+  "nyc-temple": 15,
+  "katz": 16
+ },
+ "south": {
+  "hershey": 1,
+  "gettysburg": 2,
+  "busch": 3,
+  "williamsburg": 4,
+  "yorktown": 5,
+  "jamestown": 6,
+  "wb-chapel": 7,
+  "richmond": 8
+ },
+ "dc": {
+  "arlington": 1,
+  "natural-history": 2,
+  "american-history": 3,
+  "wwii": 4,
+  "vietnam": 5,
+  "lincoln": 6,
+  "korean": 7,
+  "washington-monument": 8,
+  "air-space": 9,
+  "udvar": 10,
+  "fords": 11,
+  "white-house": 12,
+  "archives": 13,
+  "jefferson": 14,
+  "fdr": 15,
+  "mlk": 16,
+  "capitol": 17,
+  "dc-temple": 18
+ },
+ "philly": {
+  "valley-forge": 1,
+  "rocky": 2,
+  "phl-temple": 3,
+  "reading": 4,
+  "liberty-bell": 5,
+  "franklin": 6,
+  "independence-hall": 7,
+  "washington-square": 8,
+  "cheesesteaks": 9
+ }
+}
